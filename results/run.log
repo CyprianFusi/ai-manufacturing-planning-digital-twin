@@ -1,0 +1,39 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet.
+  warnings.warn(
+                              rmse  coverage
+split target       model                    
+shift duration_min boosting  2.152     0.605
+                   forest    2.335     0.593
+                   mlp       2.106     0.623
+      quality      boosting  2.283     0.645
+                   forest    2.372     0.623
+                   mlp       3.538     0.546
+test  duration_min boosting  1.088     0.922
+                   forest    1.124     0.914
+                   mlp       1.096     0.903
+      quality      boosting  1.325     0.884
+                   forest    1.335     0.883
+                   mlp       1.385     0.904
+                        makespan  energy  ...  tardiness  quality_violations
+disruption policy                         ...                               
+False      CP_SAT        122.540  37.317  ...     11.091                 0.0
+           EDD           135.273  37.988  ...      0.000                 0.0
+           FIFO          129.544  37.503  ...      6.291                 0.0
+           NSGA_II       134.976  37.559  ...      4.319                 0.0
+           SPT           141.853  37.778  ...     18.134                 0.0
+True       ADAPTIVE_CP   143.506  37.964  ...     31.234                 0.0
+           CP_SAT        195.006  40.336  ...    121.880                 0.0
+           EDD           213.392  41.243  ...    131.462                 0.0
+           FIFO          201.854  40.516  ...    147.147                 0.0
+           NSGA_II       215.654  40.920  ...    172.950                 0.0
+           SPT           220.233  41.043  ...    180.580                 0.0
+
+[11 rows x 6 columns]
+seed  scenario
+42    0           11
+      1           11
+      2           11
+73    0           11
+      1           11
+      2           11
+dtype: int64

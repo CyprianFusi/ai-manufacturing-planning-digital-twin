@@ -1,0 +1,9 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "seeds": [
+    42,
+    73
+  ],
+  "seconds": 13.55502955999998
+}
